@@ -33,7 +33,7 @@
   },
   "homepage": "https://github.com/yveskaufmann/retry#readme",
   "devDependencies": {
-    "@biomejs/biome": "2.6.9",
+    "@biomejs/biome": "2.6.10",
     "@types/node": "^26.6.6",
     "husky": "^9.1.7",
     "semantic-release": "^26.0.1",
